@@ -26,11 +26,11 @@ static size_t tree_height(const binary_tree_t *tree)
 }
 
 /**
- * is_perf_rec - Checks if a tree has equal leaf depth and 0/2 children
+ * is_perfect_recursive - Checks if subtree has equal leaf depth and 0/2 kids
  * @tree: Pointer to the current node
  * @height: Remaining edge height expected down to leaves
  *
- * Return: 1 if subtree is perfect at the expected height, otherwise 0
+ * Return: 1 if subtree is perfect at expected height, otherwise 0
  */
 static int is_perfect_recursive(const binary_tree_t *tree, size_t height)
 {
